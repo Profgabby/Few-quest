@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test:storyverse": "node scripts/test-storyverse.cjs",
-    "prebuild": "npm run test:storyverse"
+    "prebuild": "npm run test:storyverse && npm run test:storyverse:authority",
+    "test:storyverse:authority": "node scripts/test-storyverse-authority.cjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.7.0",
