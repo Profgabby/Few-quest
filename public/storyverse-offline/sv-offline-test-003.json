@@ -1,0 +1,162 @@
+{
+  "id": "sv-offline-test-003",
+  "edition": "1",
+  "title": "The Seed Sorting Club",
+  "kind": "original-test-fixture",
+  "scenes": [
+    {
+      "title": "The Tray",
+      "body": "Ben spread seeds on a clean tray.",
+      "questions": [
+        {
+          "prompt": "What was on the tray?",
+          "options": [
+            "Seeds",
+            "Stones"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Was the tray clean?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "The Groups",
+      "body": "He sorted the seeds by size.",
+      "questions": [
+        {
+          "prompt": "How did he sort?",
+          "options": [
+            "By size",
+            "By sound"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "What did he sort?",
+          "options": [
+            "Leaves",
+            "Seeds"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "The Count",
+      "body": "He counted each group carefully.",
+      "questions": [
+        {
+          "prompt": "What did he count?",
+          "options": [
+            "Groups of seeds",
+            "Clouds"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "How did he count?",
+          "options": [
+            "Randomly",
+            "Carefully"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "The Labels",
+      "body": "He labelled each container.",
+      "questions": [
+        {
+          "prompt": "What did he label?",
+          "options": [
+            "Containers",
+            "Windows"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Why label?",
+          "options": [
+            "Hide groups",
+            "Identify groups"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "The Check",
+      "body": "A friend checked the counts.",
+      "questions": [
+        {
+          "prompt": "Who checked?",
+          "options": [
+            "A friend",
+            "Nobody"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "What was checked?",
+          "options": [
+            "Weather",
+            "Counts"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "The Planting",
+      "body": "They planted some seeds in moist soil.",
+      "questions": [
+        {
+          "prompt": "Where did they plant?",
+          "options": [
+            "Soil",
+            "Glass"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Was the soil moist?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "The Journal",
+      "body": "They recorded their observations in a journal.",
+      "questions": [
+        {
+          "prompt": "Where were notes kept?",
+          "options": [
+            "A journal",
+            "A shoe"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "What did they record?",
+          "options": [
+            "Guesses",
+            "Observations"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}
