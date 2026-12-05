@@ -1,0 +1,162 @@
+{
+  "id": "sv-offline-test-002",
+  "edition": "1",
+  "title": "The Rain Gauge",
+  "kind": "original-test-fixture",
+  "scenes": [
+    {
+      "title": "A Rainy Morning",
+      "body": "Ada placed a rain gauge in an open space.",
+      "questions": [
+        {
+          "prompt": "What did Ada place?",
+          "options": [
+            "A rain gauge",
+            "A clock"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "Where?",
+          "options": [
+            "A cupboard",
+            "An open space"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "The Reading",
+      "body": "She read the water level at eye height.",
+      "questions": [
+        {
+          "prompt": "What did she read?",
+          "options": [
+            "Water level",
+            "Temperature"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "At what height?",
+          "options": [
+            "Above her head",
+            "Eye height"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "The Record",
+      "body": "She wrote the measurement in millimetres.",
+      "questions": [
+        {
+          "prompt": "What unit?",
+          "options": [
+            "Millimetres",
+            "Kilograms"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "What did she do?",
+          "options": [
+            "Erased it",
+            "Recorded it"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "The Empty Gauge",
+      "body": "She emptied the gauge after recording.",
+      "questions": [
+        {
+          "prompt": "What did she empty?",
+          "options": [
+            "The gauge",
+            "Her bag"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "When?",
+          "options": [
+            "Before reading",
+            "After recording"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "A Dry Day",
+      "body": "No rain fell the next day, so she recorded zero.",
+      "questions": [
+        {
+          "prompt": "How much rain?",
+          "options": [
+            "Zero",
+            "Ten"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "What did she record?",
+          "options": [
+            "A guess",
+            "Zero"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "The Comparison",
+      "body": "Ada compared the two daily readings.",
+      "questions": [
+        {
+          "prompt": "What did she compare?",
+          "options": [
+            "Daily readings",
+            "Shoes"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "How many days?",
+          "options": [
+            "Five",
+            "Two"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "title": "A New Week",
+      "body": "She planned to keep measuring each day.",
+      "questions": [
+        {
+          "prompt": "What will she measure?",
+          "options": [
+            "Rain",
+            "Noise"
+          ],
+          "correct": 0
+        },
+        {
+          "prompt": "How often?",
+          "options": [
+            "Yearly",
+            "Daily"
+          ],
+          "correct": 1
+        }
+      ]
+    }
+  ]
+}
