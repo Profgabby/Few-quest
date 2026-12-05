@@ -9,7 +9,7 @@ const modules=[
  {name:"Learn",icon:"🎓",description:"Planned vocabulary, comprehension, reading pathways and optional pronunciation activities.",status:"Planned"},
  {name:"Create",icon:"✍️",description:"Planned private guided story drafting and illustration tools with editorial safeguarding.",status:"Planned"},
  {name:"Challenges",icon:"🏆",description:"Planned reading missions, badges, classroom activities and moderated competitions.",status:"Planned"},
- {name:"Offline",icon:"⬇️",description:"Planned downloadable licensed books, local progress and safe synchronization.",status:"Planned"}
+ {name:"Offline",icon:"⬇️",description:"Experimental device-local test books and reading progress. Licensed downloads and synchronization remain planned.",status:"Experimental prototype"}
 ] as const;
 const services=[
  ["StoryVerse Listen","Audiobooks and narration"],
@@ -26,7 +26,7 @@ export default async function Page({params}:{params:Promise<{locale:string}>}) {
  <Notice>Development preview: service cards describe the product roadmap. They are not active subscriptions or operational features.</Notice>
  <h2>Six reader experiences</h2>
  <div className="sv-grid" style={{gridTemplateColumns:"repeat(auto-fit,minmax(230px,1fr))"}}>{modules.map(module=><article className="sv-card" key={module.name} style={{padding:20}}>
- <span aria-hidden="true" style={{fontSize:32}}>{module.icon}</span><h3>{module.name}</h3><p>{module.description}</p><small className="sv-muted">{module.status}</small>
+ <span aria-hidden="true" style={{fontSize:32}}>{module.icon}</span><h3>{module.name}</h3><p>{module.description}</p><small className="sv-muted">{module.status}</small>{module.name==="Offline"&&<p><Link href={`/${locale}/storyverse/bookshelf`}>Open personal bookshelf →</Link></p>}
  </article>)}</div>
  <section className="sv-panel"><h2>Seven complementary services</h2><div className="sv-grid">{services.map(([name,description])=><article className="sv-card" key={name} style={{padding:16}}><h3>{name}</h3><p>{description}</p><small className="sv-muted">Roadmap · not launched</small></article>)}</div></section>
  <section className="sv-panel"><h2>For families, schools and creators</h2><p>Guardian-managed profiles, classroom assignments, and LIFEWS-reviewed publishing will be introduced in later phases with privacy, safety and editorial controls.</p></section>
