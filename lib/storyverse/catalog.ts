@@ -1,3 +1,4 @@
+import littleExplorersExpansion from "../../content/storyverse/gardenverse/little-explorers-expansion.json";
 import master1 from "../../content/storyverse/gardenverse/beneath-the-roots-of-yesterday.json";
 import master2 from "../../content/storyverse/gardenverse/the-last-harvest-of-willow-creek.json";
 import master3 from "../../content/storyverse/gardenverse/secrets-of-the-forgotten-greenhouse.json";
@@ -62,4 +63,10 @@ for(const manuscript of [master1,master2,master3,master4,master5]){
  const story:Story={levelNumber:3,slug:manuscript.slug,title:manuscript.title,level:"Master Storytellers",world:"GardenVerse",description:"Seven-scene English editorial preview: "+manuscript.title,scenes};
  const existing=stories.findIndex(s=>s.slug===story.slug);
  if(existing>=0)stories[existing]=story;else stories.push(story);
+}
+
+// English editorial previews; photographic assets pending.
+for (const draft of littleExplorersExpansion) {
+ const story: Story = {...draft, levelNumber: 1};
+ if (!stories.some(s => s.slug === story.slug)) stories.push(story);
 }
