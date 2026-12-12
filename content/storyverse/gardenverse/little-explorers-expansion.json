@@ -1,0 +1,2402 @@
+[
+  {
+    "title": "The Carrot That Hid Underground",
+    "description": "Roots and patience",
+    "slug": "the-carrot-that-hid-underground",
+    "levelNumber": 1,
+    "level": "Little Explorers",
+    "world": "GardenVerse",
+    "scenes": [
+      {
+        "heading": "Where Is My Carrot?",
+        "body": "Kelechi loved visiting Grandma Nne's garden. There were red tomatoes, green peppers and tall sunflowers. One morning, Grandma pointed to a row of feathery leaves. “These are our carrots,” she said. Kelechi looked closely. “Where are the carrots, Grandma? I can only see leaves!” Grandma smiled. “Some garden treasures like to hide.” Kelechi looked behind the leaves and under a flowerpot. But there was not a single orange carrot in sight.",
+        "question": "Who visited the garden?",
+        "choices": [
+          {
+            "label": "Kelechi",
+            "correct": true,
+            "feedback": "Well done! Kelechi."
+          },
+          {
+            "label": "Musa",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Who visited the garden?",
+            "choices": [
+              {
+                "label": "Kelechi",
+                "correct": true,
+                "feedback": "Well done! Kelechi."
+              },
+              {
+                "label": "Musa",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What could he see?",
+            "choices": [
+              {
+                "label": "Orange roots",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Green leaves",
+                "correct": true,
+                "feedback": "Well done! Green leaves."
+              }
+            ]
+          },
+          {
+            "question": "What was hiding?",
+            "choices": [
+              {
+                "label": "A carrot",
+                "correct": true,
+                "feedback": "Well done! A carrot."
+              },
+              {
+                "label": "A flowerpot",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Who showed him the bed?",
+            "choices": [
+              {
+                "label": "His teacher",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Grandma",
+                "correct": true,
+                "feedback": "Well done! Grandma."
+              }
+            ]
+          },
+          {
+            "question": "Was Kelechi curious?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              },
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A Garden Secret",
+        "body": "Grandma knelt beside Kelechi. “Plants have different parts. Some grow above the ground. Others grow beneath it.” She showed him the roots of a small plant. “Roots help plants take in water. They also help hold plants in the soil.” Kelechi touched the soft earth. “Is my carrot hiding down there?” “Yes. The part of the carrot we usually eat is a root.” Kelechi's eyes grew wide. “The soil is hiding our lunch!” Grandma laughed.",
+        "question": "Where does the carrot root grow?",
+        "choices": [
+          {
+            "label": "In the sky",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Under the soil",
+            "correct": true,
+            "feedback": "Well done! Under the soil."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Where does the carrot root grow?",
+            "choices": [
+              {
+                "label": "In the sky",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Under the soil",
+                "correct": true,
+                "feedback": "Well done! Under the soil."
+              }
+            ]
+          },
+          {
+            "question": "What takes in water?",
+            "choices": [
+              {
+                "label": "Roots",
+                "correct": true,
+                "feedback": "Well done! Roots."
+              },
+              {
+                "label": "Flowers",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What holds plants in soil?",
+            "choices": [
+              {
+                "label": "Fruit",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Roots",
+                "correct": true,
+                "feedback": "Well done! Roots."
+              }
+            ]
+          },
+          {
+            "question": "Which carrot part do we usually eat?",
+            "choices": [
+              {
+                "label": "Root",
+                "correct": true,
+                "feedback": "Well done! Root."
+              },
+              {
+                "label": "Flower",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What did Kelechi touch?",
+            "choices": [
+              {
+                "label": "Clouds",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Soil",
+                "correct": true,
+                "feedback": "Well done! Soil."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Not Yet, Kelechi!",
+        "body": "Kelechi wanted to pull out a carrot immediately. “Wait,” Grandma said gently. “Our carrots need more time to grow.” Every morning, Kelechi visited the carrot bed. He checked the soil and helped Grandma water it when it was dry. He watched the green leaves grow bigger. “Are you ready today?” he whispered. The carrots did not answer. But beneath the soil, their roots were growing. Kelechi was learning to wait.",
+        "question": "Were the carrots ready immediately?",
+        "choices": [
+          {
+            "label": "No",
+            "correct": true,
+            "feedback": "Well done! No."
+          },
+          {
+            "label": "Yes",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Were the carrots ready immediately?",
+            "choices": [
+              {
+                "label": "No",
+                "correct": true,
+                "feedback": "Well done! No."
+              },
+              {
+                "label": "Yes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What did he learn?",
+            "choices": [
+              {
+                "label": "Running",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Patience",
+                "correct": true,
+                "feedback": "Well done! Patience."
+              }
+            ]
+          },
+          {
+            "question": "When did he water?",
+            "choices": [
+              {
+                "label": "When soil was dry",
+                "correct": true,
+                "feedback": "Well done! When soil was dry."
+              },
+              {
+                "label": "Every minute",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What grew bigger?",
+            "choices": [
+              {
+                "label": "Stones",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Leaves",
+                "correct": true,
+                "feedback": "Well done! Leaves."
+              }
+            ]
+          },
+          {
+            "question": "Did roots keep growing?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              },
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Orange Surprise",
+        "body": "Several weeks later, Grandma called him. “Today is harvest day!” She loosened the soil around a mature carrot. Kelechi held its leaves carefully. Together, they pulled. Out came a bright orange carrot! “Grandma! We found it!” They harvested another carrot. Then another. Some were long. Some were short. One had a funny shape. “This one looks like it has two legs!” Kelechi laughed. “Nature makes many wonderful shapes,” Grandma said.",
+        "question": "What day arrived?",
+        "choices": [
+          {
+            "label": "Sports day",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Harvest day",
+            "correct": true,
+            "feedback": "Well done! Harvest day."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What day arrived?",
+            "choices": [
+              {
+                "label": "Sports day",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Harvest day",
+                "correct": true,
+                "feedback": "Well done! Harvest day."
+              }
+            ]
+          },
+          {
+            "question": "Who loosened soil?",
+            "choices": [
+              {
+                "label": "Grandma",
+                "correct": true,
+                "feedback": "Well done! Grandma."
+              },
+              {
+                "label": "Amina",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What colour was the carrot?",
+            "choices": [
+              {
+                "label": "Blue",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Orange",
+                "correct": true,
+                "feedback": "Well done! Orange."
+              }
+            ]
+          },
+          {
+            "question": "Were all carrots the same shape?",
+            "choices": [
+              {
+                "label": "No",
+                "correct": true,
+                "feedback": "Well done! No."
+              },
+              {
+                "label": "Yes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What looked like two legs?",
+            "choices": [
+              {
+                "label": "A sunflower",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "A carrot",
+                "correct": true,
+                "feedback": "Well done! A carrot."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A Delicious Discovery",
+        "body": "Grandma washed the carrots with clean water and prepared them for lunch. Kelechi helped set the table. He tasted a small piece of cooked carrot. “Sweet!” he said. He told everyone about the vegetables that grew beneath the soil. That evening, he drew a carrot with green leaves above the ground and an orange root below. Grandma helped him write: Wonderful things can grow where we cannot see them. Kelechi could hardly wait to discover another garden secret.",
+        "question": "Who washed the carrots?",
+        "choices": [
+          {
+            "label": "Grandma",
+            "correct": true,
+            "feedback": "Well done! Grandma."
+          },
+          {
+            "label": "Tunde",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Who washed the carrots?",
+            "choices": [
+              {
+                "label": "Grandma",
+                "correct": true,
+                "feedback": "Well done! Grandma."
+              },
+              {
+                "label": "Tunde",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "How did the carrot taste?",
+            "choices": [
+              {
+                "label": "Salty",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Sweet",
+                "correct": true,
+                "feedback": "Well done! Sweet."
+              }
+            ]
+          },
+          {
+            "question": "What did he draw?",
+            "choices": [
+              {
+                "label": "A carrot plant",
+                "correct": true,
+                "feedback": "Well done! A carrot plant."
+              },
+              {
+                "label": "A car",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Where were the leaves?",
+            "choices": [
+              {
+                "label": "Below soil",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Above soil",
+                "correct": true,
+                "feedback": "Well done! Above soil."
+              }
+            ]
+          },
+          {
+            "question": "Where was the root?",
+            "choices": [
+              {
+                "label": "Below soil",
+                "correct": true,
+                "feedback": "Well done! Below soil."
+              },
+              {
+                "label": "Above soil",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Ada and the Thirsty Tomato",
+    "description": "Water and mulch",
+    "slug": "ada-and-the-thirsty-tomato",
+    "levelNumber": 1,
+    "level": "Little Explorers",
+    "world": "GardenVerse",
+    "scenes": [
+      {
+        "heading": "A Sad Little Plant",
+        "body": "Ada had a favourite tomato plant. She called it Ruby because she hoped it would grow beautiful red tomatoes. Every morning, Ada greeted Ruby before breakfast. One sunny afternoon, Ruby's leaves were hanging down. “Daddy! Ruby looks sad!” Her father came to the garden and looked carefully. “Perhaps Ruby needs some water,” he said.",
+        "question": "What was the plant called?",
+        "choices": [
+          {
+            "label": "Bibi",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Ruby",
+            "correct": true,
+            "feedback": "Well done! Ruby."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What was the plant called?",
+            "choices": [
+              {
+                "label": "Bibi",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Ruby",
+                "correct": true,
+                "feedback": "Well done! Ruby."
+              }
+            ]
+          },
+          {
+            "question": "What kind of plant was Ruby?",
+            "choices": [
+              {
+                "label": "Tomato",
+                "correct": true,
+                "feedback": "Well done! Tomato."
+              },
+              {
+                "label": "Carrot",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What happened to its leaves?",
+            "choices": [
+              {
+                "label": "They became flowers",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "They drooped",
+                "correct": true,
+                "feedback": "Well done! They drooped."
+              }
+            ]
+          },
+          {
+            "question": "Who helped Ada?",
+            "choices": [
+              {
+                "label": "Daddy",
+                "correct": true,
+                "feedback": "Well done! Daddy."
+              },
+              {
+                "label": "Grandma",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What might Ruby need?",
+            "choices": [
+              {
+                "label": "A toy",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Water",
+                "correct": true,
+                "feedback": "Well done! Water."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Dry Soil",
+        "body": "Daddy showed Ada how to check the soil with her finger. The soil felt dry and dusty. “Plants need water. Their roots take water from the soil.” Ada hurried to fetch her yellow watering can. She wanted to pour the entire can over Ruby. “Slowly,” Daddy reminded her. “Too much water can also cause problems. Give the soil enough water without flooding it.” Ada poured gently around the base of the plant. “Drink well, Ruby,” she whispered.",
+        "question": "How did the soil feel?",
+        "choices": [
+          {
+            "label": "Dry",
+            "correct": true,
+            "feedback": "Well done! Dry."
+          },
+          {
+            "label": "Frozen",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "How did the soil feel?",
+            "choices": [
+              {
+                "label": "Dry",
+                "correct": true,
+                "feedback": "Well done! Dry."
+              },
+              {
+                "label": "Frozen",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What takes water from soil?",
+            "choices": [
+              {
+                "label": "Fruit",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Roots",
+                "correct": true,
+                "feedback": "Well done! Roots."
+              }
+            ]
+          },
+          {
+            "question": "What colour was the can?",
+            "choices": [
+              {
+                "label": "Yellow",
+                "correct": true,
+                "feedback": "Well done! Yellow."
+              },
+              {
+                "label": "Purple",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "How should Ada pour?",
+            "choices": [
+              {
+                "label": "Very quickly",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Gently",
+                "correct": true,
+                "feedback": "Well done! Gently."
+              }
+            ]
+          },
+          {
+            "question": "Should she flood the soil?",
+            "choices": [
+              {
+                "label": "No",
+                "correct": true,
+                "feedback": "Well done! No."
+              },
+              {
+                "label": "Yes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ruby's Blanket",
+        "body": "The next morning, Ruby looked better. Ada clapped happily. Daddy brought some clean, dry leaves. “Let us give Ruby a blanket.” “A blanket? In this hot weather?” Ada asked. Daddy placed the leaves around the plant, leaving a little space around its stem. “This is called mulch. It helps keep water in the soil for longer.” Ada liked the idea. “Ruby has a garden blanket!”",
+        "question": "What did Daddy bring?",
+        "choices": [
+          {
+            "label": "Toys",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Dry leaves",
+            "correct": true,
+            "feedback": "Well done! Dry leaves."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What did Daddy bring?",
+            "choices": [
+              {
+                "label": "Toys",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Dry leaves",
+                "correct": true,
+                "feedback": "Well done! Dry leaves."
+              }
+            ]
+          },
+          {
+            "question": "What was the blanket called?",
+            "choices": [
+              {
+                "label": "Mulch",
+                "correct": true,
+                "feedback": "Well done! Mulch."
+              },
+              {
+                "label": "Pollen",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Where did he place it?",
+            "choices": [
+              {
+                "label": "On its flowers",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Around the plant",
+                "correct": true,
+                "feedback": "Well done! Around the plant."
+              }
+            ]
+          },
+          {
+            "question": "What does mulch help retain?",
+            "choices": [
+              {
+                "label": "Soil water",
+                "correct": true,
+                "feedback": "Well done! Soil water."
+              },
+              {
+                "label": "Sunlight",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Did Ruby look better?",
+            "choices": [
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Water Keeper",
+        "body": "Ada made a new garden routine. Each morning, she checked the soil before watering. When the soil was still moist, she left Ruby alone. When it was becoming dry, she watered gently. She also helped Daddy collect rainwater in a covered garden container. “We should not waste water,” Daddy explained. Ada imagined every little drop travelling towards Ruby's roots. “I will be a water keeper,” she declared.",
+        "question": "What did Ada check first?",
+        "choices": [
+          {
+            "label": "Soil",
+            "correct": true,
+            "feedback": "Well done! Soil."
+          },
+          {
+            "label": "The clock",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What did Ada check first?",
+            "choices": [
+              {
+                "label": "Soil",
+                "correct": true,
+                "feedback": "Well done! Soil."
+              },
+              {
+                "label": "The clock",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Did moist soil always need water?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "No",
+                "correct": true,
+                "feedback": "Well done! No."
+              }
+            ]
+          },
+          {
+            "question": "What water did they collect?",
+            "choices": [
+              {
+                "label": "Rainwater",
+                "correct": true,
+                "feedback": "Well done! Rainwater."
+              },
+              {
+                "label": "Seawater",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Should water be wasted?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "No",
+                "correct": true,
+                "feedback": "Well done! No."
+              }
+            ]
+          },
+          {
+            "question": "What did Ada call herself?",
+            "choices": [
+              {
+                "label": "Water keeper",
+                "correct": true,
+                "feedback": "Well done! Water keeper."
+              },
+              {
+                "label": "Detective",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Ruby's Red Gift",
+        "body": "As the weeks passed, small yellow flowers appeared. Then came little green tomatoes. Slowly, some turned red. Ada called Daddy excitedly. “Ruby has a gift for us!” Together, they picked a ripe tomato and washed it. Daddy added it to their lunch. Ada smiled as she ate. She had learned that caring for a plant meant watching, thinking and giving it what it needed. Not too little. Not too much. Just enough.",
+        "question": "What appeared before tomatoes?",
+        "choices": [
+          {
+            "label": "Carrots",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Flowers",
+            "correct": true,
+            "feedback": "Well done! Flowers."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What appeared before tomatoes?",
+            "choices": [
+              {
+                "label": "Carrots",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Flowers",
+                "correct": true,
+                "feedback": "Well done! Flowers."
+              }
+            ]
+          },
+          {
+            "question": "What colour were young tomatoes?",
+            "choices": [
+              {
+                "label": "Green",
+                "correct": true,
+                "feedback": "Well done! Green."
+              },
+              {
+                "label": "Purple",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What colour did some ripe tomatoes become?",
+            "choices": [
+              {
+                "label": "Blue",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Red",
+                "correct": true,
+                "feedback": "Well done! Red."
+              }
+            ]
+          },
+          {
+            "question": "What did Daddy prepare?",
+            "choices": [
+              {
+                "label": "Lunch",
+                "correct": true,
+                "feedback": "Well done! Lunch."
+              },
+              {
+                "label": "A notebook",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "How much water should plants receive?",
+            "choices": [
+              {
+                "label": "As much as possible",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Enough",
+                "correct": true,
+                "feedback": "Well done! Enough."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The Little Bee's Busy Morning",
+    "description": "Pollination",
+    "slug": "the-little-bees-busy-morning",
+    "levelNumber": 1,
+    "level": "Little Explorers",
+    "world": "GardenVerse",
+    "scenes": [
+      {
+        "heading": "Buzz, Buzz, Buzz!",
+        "body": "Zuri was walking through her school garden when she heard a sound. Buzz! Buzz! Buzz! A little bee landed on a yellow flower. Zuri stepped backwards. “Teacher Amaka! There is a bee!” Teacher Amaka smiled. “Let us watch quietly from here. Bees are important garden visitors.” Zuri decided to call her Bibi. “What are you doing, Bibi?” she whispered.",
+        "question": "What sound did Zuri hear?",
+        "choices": [
+          {
+            "label": "Buzz",
+            "correct": true,
+            "feedback": "Well done! Buzz."
+          },
+          {
+            "label": "Roar",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What sound did Zuri hear?",
+            "choices": [
+              {
+                "label": "Buzz",
+                "correct": true,
+                "feedback": "Well done! Buzz."
+              },
+              {
+                "label": "Roar",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Where did the bee land?",
+            "choices": [
+              {
+                "label": "A chair",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "A flower",
+                "correct": true,
+                "feedback": "Well done! A flower."
+              }
+            ]
+          },
+          {
+            "question": "What did she name the bee?",
+            "choices": [
+              {
+                "label": "Bibi",
+                "correct": true,
+                "feedback": "Well done! Bibi."
+              },
+              {
+                "label": "Ruby",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Who helped Zuri?",
+            "choices": [
+              {
+                "label": "Grandma",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Teacher Amaka",
+                "correct": true,
+                "feedback": "Well done! Teacher Amaka."
+              }
+            ]
+          },
+          {
+            "question": "How should she watch bees?",
+            "choices": [
+              {
+                "label": "From a distance",
+                "correct": true,
+                "feedback": "Well done! From a distance."
+              },
+              {
+                "label": "By grabbing them",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A Flower Breakfast",
+        "body": "Bibi moved from one flower to another. She was searching for food. Teacher Amaka explained that many flowers contain a sweet liquid called nectar. Bees also collect pollen. Zuri noticed tiny yellow grains on Bibi's body. “She looks as if she has yellow socks!” Zuri giggled. “Those little grains are pollen,” Teacher Amaka said. Bibi flew towards another flower. Zuri watched without trying to touch her.",
+        "question": "What sweet liquid do flowers contain?",
+        "choices": [
+          {
+            "label": "Milk",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Nectar",
+            "correct": true,
+            "feedback": "Well done! Nectar."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What sweet liquid do flowers contain?",
+            "choices": [
+              {
+                "label": "Milk",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Nectar",
+                "correct": true,
+                "feedback": "Well done! Nectar."
+              }
+            ]
+          },
+          {
+            "question": "What yellow grains did Zuri see?",
+            "choices": [
+              {
+                "label": "Pollen",
+                "correct": true,
+                "feedback": "Well done! Pollen."
+              },
+              {
+                "label": "Sand",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What did Bibi visit?",
+            "choices": [
+              {
+                "label": "Books",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Flowers",
+                "correct": true,
+                "feedback": "Well done! Flowers."
+              }
+            ]
+          },
+          {
+            "question": "Why was Bibi visiting flowers?",
+            "choices": [
+              {
+                "label": "To find food",
+                "correct": true,
+                "feedback": "Well done! To find food."
+              },
+              {
+                "label": "To sleep",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Did Zuri touch the bee?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "No",
+                "correct": true,
+                "feedback": "Well done! No."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Helpful Visitor",
+        "body": "“Why does Bibi visit so many flowers?” Zuri asked. “When bees visit flowers, they can carry pollen from one flower to another,” Teacher Amaka explained. “This is called pollination. It helps many plants make fruits and seeds.” Zuri looked at the cucumber flowers. “Can bees help our cucumbers grow?” “Yes. Bees help many kinds of garden plants.” Zuri had never imagined that such a small creature could do such important work.",
+        "question": "What can bees carry?",
+        "choices": [
+          {
+            "label": "Pollen",
+            "correct": true,
+            "feedback": "Well done! Pollen."
+          },
+          {
+            "label": "Stones",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What can bees carry?",
+            "choices": [
+              {
+                "label": "Pollen",
+                "correct": true,
+                "feedback": "Well done! Pollen."
+              },
+              {
+                "label": "Stones",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What is this called?",
+            "choices": [
+              {
+                "label": "Harvesting",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Pollination",
+                "correct": true,
+                "feedback": "Well done! Pollination."
+              }
+            ]
+          },
+          {
+            "question": "What can pollination help plants make?",
+            "choices": [
+              {
+                "label": "Fruits and seeds",
+                "correct": true,
+                "feedback": "Well done! Fruits and seeds."
+              },
+              {
+                "label": "Pencils",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Which crop did Zuri ask about?",
+            "choices": [
+              {
+                "label": "Carrot",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Cucumber",
+                "correct": true,
+                "feedback": "Well done! Cucumber."
+              }
+            ]
+          },
+          {
+            "question": "Can small creatures be helpful?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              },
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Flowers for Bibi",
+        "body": "The children decided to grow more flowers near their vegetable garden. They planted suitable flowering plants with Teacher Amaka. They watered them carefully and watched them grow. When flowers opened, more insects came to visit. There were bees and butterflies. Zuri wanted to wave at every visitor. But she remembered to give them space. “The garden belongs to little creatures too,” she said.",
+        "question": "What did the children plant?",
+        "choices": [
+          {
+            "label": "Shoes",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Flowers",
+            "correct": true,
+            "feedback": "Well done! Flowers."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What did the children plant?",
+            "choices": [
+              {
+                "label": "Shoes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Flowers",
+                "correct": true,
+                "feedback": "Well done! Flowers."
+              }
+            ]
+          },
+          {
+            "question": "Who helped them?",
+            "choices": [
+              {
+                "label": "Teacher Amaka",
+                "correct": true,
+                "feedback": "Well done! Teacher Amaka."
+              },
+              {
+                "label": "A driver",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What other insects visited?",
+            "choices": [
+              {
+                "label": "Elephants",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Butterflies",
+                "correct": true,
+                "feedback": "Well done! Butterflies."
+              }
+            ]
+          },
+          {
+            "question": "Should insects have space?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              },
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Did children care for plants?",
+            "choices": [
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A Garden Full of Friends",
+        "body": "Later that season, the children harvested cucumbers. Zuri held one proudly. “Thank you, garden helpers!” Teacher Amaka reminded the children that plants also needed sunlight, water, healthy soil and good care. Zuri looked at the flowers. Another little bee was visiting. “Good morning, Bibi!” She did not know whether it was the same bee. But she knew that every helpful garden visitor deserved respect.",
+        "question": "What did they harvest?",
+        "choices": [
+          {
+            "label": "Cucumbers",
+            "correct": true,
+            "feedback": "Well done! Cucumbers."
+          },
+          {
+            "label": "Mangoes",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What did they harvest?",
+            "choices": [
+              {
+                "label": "Cucumbers",
+                "correct": true,
+                "feedback": "Well done! Cucumbers."
+              },
+              {
+                "label": "Mangoes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What else do plants need?",
+            "choices": [
+              {
+                "label": "Toys",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Water and sunlight",
+                "correct": true,
+                "feedback": "Well done! Water and sunlight."
+              }
+            ]
+          },
+          {
+            "question": "Was Zuri sure it was the same bee?",
+            "choices": [
+              {
+                "label": "No",
+                "correct": true,
+                "feedback": "Well done! No."
+              },
+              {
+                "label": "Yes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "How should we treat helpful insects?",
+            "choices": [
+              {
+                "label": "With anger",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "With respect",
+                "correct": true,
+                "feedback": "Well done! With respect."
+              }
+            ]
+          },
+          {
+            "question": "What did Zuri say?",
+            "choices": [
+              {
+                "label": "Good morning",
+                "correct": true,
+                "feedback": "Well done! Good morning."
+              },
+              {
+                "label": "Go away",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Who Ate the Lettuce Leaves?",
+    "description": "Observation and evidence",
+    "slug": "who-ate-the-lettuce-leaves",
+    "levelNumber": 1,
+    "level": "Little Explorers",
+    "world": "GardenVerse",
+    "scenes": [
+      {
+        "heading": "The Mystery",
+        "body": "Tunde and Amina were proud of their lettuce bed. The leaves were green, wide and beautiful. But one morning, Amina noticed something unusual. “Look, Tunde!” There were little holes in several leaves. “Someone has been eating our lettuce!” Tunde looked around. There were no people nearby. “Perhaps a tiny garden visitor came while we were away.” The children decided to become garden detectives.",
+        "question": "Who found the holes?",
+        "choices": [
+          {
+            "label": "Kofi",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Amina",
+            "correct": true,
+            "feedback": "Well done! Amina."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Who found the holes?",
+            "choices": [
+              {
+                "label": "Kofi",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Amina",
+                "correct": true,
+                "feedback": "Well done! Amina."
+              }
+            ]
+          },
+          {
+            "question": "Which crop was damaged?",
+            "choices": [
+              {
+                "label": "Lettuce",
+                "correct": true,
+                "feedback": "Well done! Lettuce."
+              },
+              {
+                "label": "Carrot",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What was unusual?",
+            "choices": [
+              {
+                "label": "Blue flowers",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Holes in leaves",
+                "correct": true,
+                "feedback": "Well done! Holes in leaves."
+              }
+            ]
+          },
+          {
+            "question": "What did they become?",
+            "choices": [
+              {
+                "label": "Garden detectives",
+                "correct": true,
+                "feedback": "Well done! Garden detectives."
+              },
+              {
+                "label": "Cooks",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Did they know the cause immediately?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "No",
+                "correct": true,
+                "feedback": "Well done! No."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Looking for Clues",
+        "body": "Teacher Grace gave the children a magnifying glass. “Good detectives look carefully before deciding what happened,” she said. Tunde examined the damaged leaves. Amina looked at the soil. They noticed that some plants had holes while others did not. “Maybe the visitor likes certain leaves,” Amina suggested. Teacher Grace asked them to record what they saw. The children drew pictures of the damaged leaves in their garden notebook.",
+        "question": "What tool helped them look?",
+        "choices": [
+          {
+            "label": "Magnifying glass",
+            "correct": true,
+            "feedback": "Well done! Magnifying glass."
+          },
+          {
+            "label": "Spoon",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What tool helped them look?",
+            "choices": [
+              {
+                "label": "Magnifying glass",
+                "correct": true,
+                "feedback": "Well done! Magnifying glass."
+              },
+              {
+                "label": "Spoon",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Who gave them the tool?",
+            "choices": [
+              {
+                "label": "Daddy",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Teacher Grace",
+                "correct": true,
+                "feedback": "Well done! Teacher Grace."
+              }
+            ]
+          },
+          {
+            "question": "Did all plants have holes?",
+            "choices": [
+              {
+                "label": "No",
+                "correct": true,
+                "feedback": "Well done! No."
+              },
+              {
+                "label": "Yes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Where did they record clues?",
+            "choices": [
+              {
+                "label": "Lunchbox",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Notebook",
+                "correct": true,
+                "feedback": "Well done! Notebook."
+              }
+            ]
+          },
+          {
+            "question": "Should detectives look carefully?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              },
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Hidden Visitor",
+        "body": "Teacher Grace gently lifted a lettuce leaf. “There is something underneath!” A tiny green caterpillar was resting there. Tunde bent closer. “It is almost the same colour as the leaf!” The children watched the caterpillar move. “Some caterpillars eat plant leaves,” Teacher Grace explained. “We have found an important clue.” Amina smiled. “Our visitor may be a very hungry caterpillar!”",
+        "question": "What was beneath the leaf?",
+        "choices": [
+          {
+            "label": "Carrot",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Caterpillar",
+            "correct": true,
+            "feedback": "Well done! Caterpillar."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What was beneath the leaf?",
+            "choices": [
+              {
+                "label": "Carrot",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Caterpillar",
+                "correct": true,
+                "feedback": "Well done! Caterpillar."
+              }
+            ]
+          },
+          {
+            "question": "What colour was it?",
+            "choices": [
+              {
+                "label": "Green",
+                "correct": true,
+                "feedback": "Well done! Green."
+              },
+              {
+                "label": "Blue",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What can some caterpillars eat?",
+            "choices": [
+              {
+                "label": "Rocks",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Leaves",
+                "correct": true,
+                "feedback": "Well done! Leaves."
+              }
+            ]
+          },
+          {
+            "question": "Was this an important clue?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              },
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Who lifted the leaf?",
+            "choices": [
+              {
+                "label": "Kofi",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Teacher Grace",
+                "correct": true,
+                "feedback": "Well done! Teacher Grace."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Protecting Our Garden",
+        "body": "Teacher Grace explained that insects were part of nature, but gardeners sometimes needed to protect their crops. With her help, the children carefully moved the caterpillar to a suitable plant away from the lettuce bed. They covered the lettuce with fine protective garden mesh. The mesh allowed sunlight and air to reach the plants. Every morning, the children checked their garden. They looked for new holes and recorded their observations.",
+        "question": "What protected the lettuce?",
+        "choices": [
+          {
+            "label": "Garden mesh",
+            "correct": true,
+            "feedback": "Well done! Garden mesh."
+          },
+          {
+            "label": "A thick blanket",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What protected the lettuce?",
+            "choices": [
+              {
+                "label": "Garden mesh",
+                "correct": true,
+                "feedback": "Well done! Garden mesh."
+              },
+              {
+                "label": "A thick blanket",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Who helped move the caterpillar?",
+            "choices": [
+              {
+                "label": "Nobody",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Teacher Grace",
+                "correct": true,
+                "feedback": "Well done! Teacher Grace."
+              }
+            ]
+          },
+          {
+            "question": "Could air pass through mesh?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              },
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What did they check?",
+            "choices": [
+              {
+                "label": "Their shoes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "New holes",
+                "correct": true,
+                "feedback": "Well done! New holes."
+              }
+            ]
+          },
+          {
+            "question": "Did they record observations?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              },
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Mystery Solved",
+        "body": "After several days, the children noticed fewer new holes. Fresh lettuce leaves were growing. Tunde opened their notebook. “We looked for clues.” “We found a caterpillar,” Amina added. “And we protected our plants,” said Teacher Grace. The children felt proud. They had learned that solving a mystery required careful observation, patience and evidence. Tunde looked at the garden. “What mystery shall we solve next?”",
+        "question": "Were there fewer new holes?",
+        "choices": [
+          {
+            "label": "No",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Yes",
+            "correct": true,
+            "feedback": "Well done! Yes."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Were there fewer new holes?",
+            "choices": [
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              }
+            ]
+          },
+          {
+            "question": "What was growing?",
+            "choices": [
+              {
+                "label": "Fresh leaves",
+                "correct": true,
+                "feedback": "Well done! Fresh leaves."
+              },
+              {
+                "label": "Stones",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What helped solve the mystery?",
+            "choices": [
+              {
+                "label": "Guessing alone",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Evidence",
+                "correct": true,
+                "feedback": "Well done! Evidence."
+              }
+            ]
+          },
+          {
+            "question": "How did they feel?",
+            "choices": [
+              {
+                "label": "Proud",
+                "correct": true,
+                "feedback": "Well done! Proud."
+              },
+              {
+                "label": "Angry",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What did Tunde want next?",
+            "choices": [
+              {
+                "label": "A broken plant",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Another mystery",
+                "correct": true,
+                "feedback": "Well done! Another mystery."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "The Garden's Rainbow Feast",
+    "description": "Nutrition and sharing",
+    "slug": "the-gardens-rainbow-feast",
+    "levelNumber": 1,
+    "level": "Little Explorers",
+    "world": "GardenVerse",
+    "scenes": [
+      {
+        "heading": "A Special Celebration",
+        "body": "Teacher Joy had wonderful news. “Tomorrow, we will celebrate our garden harvest!” The children cheered. They had spent many weeks planting, watering and caring for their vegetables. Amara looked at the red tomatoes. Musa pointed to the green cucumbers. Kofi noticed the orange carrots. “Our garden looks like a rainbow!” he said. Teacher Joy smiled. “Then we shall have a rainbow feast!”",
+        "question": "What were they celebrating?",
+        "choices": [
+          {
+            "label": "Harvest",
+            "correct": true,
+            "feedback": "Well done! Harvest."
+          },
+          {
+            "label": "Football",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What were they celebrating?",
+            "choices": [
+              {
+                "label": "Harvest",
+                "correct": true,
+                "feedback": "Well done! Harvest."
+              },
+              {
+                "label": "Football",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Who announced it?",
+            "choices": [
+              {
+                "label": "Grandma",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Teacher Joy",
+                "correct": true,
+                "feedback": "Well done! Teacher Joy."
+              }
+            ]
+          },
+          {
+            "question": "What colour were tomatoes?",
+            "choices": [
+              {
+                "label": "Red",
+                "correct": true,
+                "feedback": "Well done! Red."
+              },
+              {
+                "label": "Blue",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What did the garden resemble?",
+            "choices": [
+              {
+                "label": "A road",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "A rainbow",
+                "correct": true,
+                "feedback": "Well done! A rainbow."
+              }
+            ]
+          },
+          {
+            "question": "Had children cared for plants?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              },
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Finding the Colours",
+        "body": "The children carried small harvest baskets. Amara collected ripe red tomatoes. Musa helped pick green cucumbers. Kofi harvested orange carrots with Teacher Joy. Other children gathered yellow peppers and purple cabbage. They arranged the vegetables by colour. “Red, orange, yellow, green and purple!” they called. Their table looked bright and beautiful. “Different vegetables give our bodies different useful nutrients,” Teacher Joy explained.",
+        "question": "Who collected tomatoes?",
+        "choices": [
+          {
+            "label": "Musa",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "Amara",
+            "correct": true,
+            "feedback": "Well done! Amara."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Who collected tomatoes?",
+            "choices": [
+              {
+                "label": "Musa",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Amara",
+                "correct": true,
+                "feedback": "Well done! Amara."
+              }
+            ]
+          },
+          {
+            "question": "Who picked cucumbers?",
+            "choices": [
+              {
+                "label": "Musa",
+                "correct": true,
+                "feedback": "Well done! Musa."
+              },
+              {
+                "label": "Kofi",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What colour were carrots?",
+            "choices": [
+              {
+                "label": "Blue",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Orange",
+                "correct": true,
+                "feedback": "Well done! Orange."
+              }
+            ]
+          },
+          {
+            "question": "What colour was the cabbage?",
+            "choices": [
+              {
+                "label": "Purple",
+                "correct": true,
+                "feedback": "Well done! Purple."
+              },
+              {
+                "label": "White",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What do vegetables provide?",
+            "choices": [
+              {
+                "label": "Toys",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Useful nutrients",
+                "correct": true,
+                "feedback": "Well done! Useful nutrients."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Clean Hands, Clean Food",
+        "body": "Before preparing the food, everyone washed their hands. Teacher Joy and the school cook washed the vegetables with clean water. The adults used knives to prepare the ingredients safely. The children helped arrange the prepared vegetables on plates. Amara made a colourful pattern. Red, green, orange. Red, green, orange. “It is a delicious rainbow!” she said.",
+        "question": "What did everyone wash first?",
+        "choices": [
+          {
+            "label": "Hands",
+            "correct": true,
+            "feedback": "Well done! Hands."
+          },
+          {
+            "label": "Shoes",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "What did everyone wash first?",
+            "choices": [
+              {
+                "label": "Hands",
+                "correct": true,
+                "feedback": "Well done! Hands."
+              },
+              {
+                "label": "Shoes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Who used knives?",
+            "choices": [
+              {
+                "label": "Children alone",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Adults",
+                "correct": true,
+                "feedback": "Well done! Adults."
+              }
+            ]
+          },
+          {
+            "question": "What water washed vegetables?",
+            "choices": [
+              {
+                "label": "Clean water",
+                "correct": true,
+                "feedback": "Well done! Clean water."
+              },
+              {
+                "label": "Dirty water",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What did Amara make?",
+            "choices": [
+              {
+                "label": "Paper boat",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Colour pattern",
+                "correct": true,
+                "feedback": "Well done! Colour pattern."
+              }
+            ]
+          },
+          {
+            "question": "Should food be prepared safely?",
+            "choices": [
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              },
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "A Feast for Everyone",
+        "body": "The children sat together at a long table. There were colourful vegetables and other nourishing foods to enjoy. Musa tried a vegetable he had never tasted before. Kofi discovered that he liked purple cabbage. Amara offered a piece of cucumber to her friend. Everyone had something to eat. “Food tastes even better when we share it,” Teacher Joy said. The children agreed.",
+        "question": "Where did they sit?",
+        "choices": [
+          {
+            "label": "In a tree",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          },
+          {
+            "label": "At a long table",
+            "correct": true,
+            "feedback": "Well done! At a long table."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Where did they sit?",
+            "choices": [
+              {
+                "label": "In a tree",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "At a long table",
+                "correct": true,
+                "feedback": "Well done! At a long table."
+              }
+            ]
+          },
+          {
+            "question": "What did Musa try?",
+            "choices": [
+              {
+                "label": "A new vegetable",
+                "correct": true,
+                "feedback": "Well done! A new vegetable."
+              },
+              {
+                "label": "A pencil",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What did Kofi like?",
+            "choices": [
+              {
+                "label": "Soil",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Purple cabbage",
+                "correct": true,
+                "feedback": "Well done! Purple cabbage."
+              }
+            ]
+          },
+          {
+            "question": "What did Amara share?",
+            "choices": [
+              {
+                "label": "Cucumber",
+                "correct": true,
+                "feedback": "Well done! Cucumber."
+              },
+              {
+                "label": "A stone",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "Did everyone have food?",
+            "choices": [
+              {
+                "label": "No",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Yes",
+                "correct": true,
+                "feedback": "Well done! Yes."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The Next Rainbow",
+        "body": "After the feast, the children returned to the garden. Some plants had finished producing food. Other plants were still growing. Teacher Joy showed them new seeds. “Every harvest can be the beginning of another garden adventure.” The children prepared to plant again. Amara looked at the empty harvest basket. “Soon we will fill it with another rainbow!” Everyone smiled. Their garden had given them more than food. It had given them friendship, knowledge and wonderful memories.",
+        "question": "Where did they return?",
+        "choices": [
+          {
+            "label": "Garden",
+            "correct": true,
+            "feedback": "Well done! Garden."
+          },
+          {
+            "label": "Market",
+            "correct": false,
+            "feedback": "Try again. Think about the story."
+          }
+        ],
+        "questions": [
+          {
+            "question": "Where did they return?",
+            "choices": [
+              {
+                "label": "Garden",
+                "correct": true,
+                "feedback": "Well done! Garden."
+              },
+              {
+                "label": "Market",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What did Teacher Joy show them?",
+            "choices": [
+              {
+                "label": "Shoes",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Seeds",
+                "correct": true,
+                "feedback": "Well done! Seeds."
+              }
+            ]
+          },
+          {
+            "question": "What can follow harvest?",
+            "choices": [
+              {
+                "label": "New planting",
+                "correct": true,
+                "feedback": "Well done! New planting."
+              },
+              {
+                "label": "Nothing ever",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          },
+          {
+            "question": "What did Amara want to fill?",
+            "choices": [
+              {
+                "label": "School bag",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              },
+              {
+                "label": "Harvest basket",
+                "correct": true,
+                "feedback": "Well done! Harvest basket."
+              }
+            ]
+          },
+          {
+            "question": "What else did the garden give them?",
+            "choices": [
+              {
+                "label": "Friendship and knowledge",
+                "correct": true,
+                "feedback": "Well done! Friendship and knowledge."
+              },
+              {
+                "label": "Televisions",
+                "correct": false,
+                "feedback": "Try again. Think about the story."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
